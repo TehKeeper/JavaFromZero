@@ -11,11 +11,11 @@ import com.mycompany.mavenproject1.Homework2.StudentReader;
  * @author lexme
  */
 public class Mavenproject1 {
+    
+    private static final String filePath = "E:\\Java Projects\\JavaFromZero\\mavenproject1\\src\\main\\java\\com\\mycompany\\mavenproject1\\Homework2\\Students with Books.txt";
 
     public static void main(String[] args) {
         StudentReader sReader = new StudentReader();
-        //sReader.readStudents("E:\\Java Projects\\JavaFromZero\\mavenproject1\\src\\main\\java\\com\\mycompany\\plainText.txt");
-        sReader.readStudents("E:\\Java Projects\\JavaFromZero\\mavenproject1\\src\\main\\java\\com\\mycompany\\Students with Books.txt");
-        //sReader.writeStudents("E:\\Java Projects\\JavaFromZero\\mavenproject1\\src\\main\\java\\com\\mycompany\\Students with Books.txt");
+        sReader.readStudents(filePath);
     }
 }
