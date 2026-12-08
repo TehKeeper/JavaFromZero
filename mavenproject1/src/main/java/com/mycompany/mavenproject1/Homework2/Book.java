@@ -57,12 +57,9 @@ public class Book {
         return author + ": \"" + name + "\", " + year + " г., " + pages + " стр. ";
     }
     
+    //Фабрика
     public static Book fromString(String s){
-        //System.out.println("Books String: "+s);
         String[] split = s.split("~");
-        /* for (int i = 0; i < split.length; i++) {
-            System.out.println(" ["+i+"]"+split[i]);
-        }*/
         return new Book(split[0],split[1],Integer.parseInt(split[2].substring(0, 4)), Integer.parseInt(split[3].replace(" стр.", "")));
     }
 

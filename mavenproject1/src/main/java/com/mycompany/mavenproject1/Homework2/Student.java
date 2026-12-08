@@ -34,6 +34,7 @@ public class Student {
         this.name = name;
     }
 
+    //Основная фабрика-парсер
     public static Student makeFromString(String s) {
         String[] parts = s.split(" - ");
 
@@ -43,7 +44,7 @@ public class Student {
                 .toList());
     }
 
-    //Тестовый 
+    //Тестовая фабрика из префабов 
     public static Student makeFromPrefabs(String s) {
         HashSet<Student> tmpStudents = new HashSet<Student>();
         studentCounter = ++studentCounter % 5;
