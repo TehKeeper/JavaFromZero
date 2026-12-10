@@ -10,19 +10,13 @@ package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
  */
 public class BehaviourParams {
     private final int hp;
-    private final boolean seenHero;
 
-    public BehaviourParams(Integer hp, Boolean seenHero) {
+    public BehaviourParams(Integer hp) {
         this.hp = hp;
-        this.seenHero = seenHero;
     }
 
     public Integer getHp() {
         return hp;
-    }
-
-    public Boolean getSeenHero() {
-        return seenHero;
     }
     
     

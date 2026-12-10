@@ -32,8 +32,13 @@ public class Homework3Main {
         
         try {
             for (int i = 0; i < 5; i++) {
-                TimeUnit.SECONDS.sleep(1);
+             
+            }
+            
+            while(gobbo.getHp()>0 && boblin.getHp()>0){
+                   TimeUnit.SECONDS.sleep(1);
                 gobbo.damage();
+                boblin.damage();
             }
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();

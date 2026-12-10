@@ -12,7 +12,7 @@ public class EnemyAttackBehaviour implements IEnemyBehaviour {
 
     @Override
     public void PerformAction(String enemyName) {
-        System.out.println(enemyName + " атакует героя!");
+        System.out.println(enemyName + " дерётся!");
     }
 
 }

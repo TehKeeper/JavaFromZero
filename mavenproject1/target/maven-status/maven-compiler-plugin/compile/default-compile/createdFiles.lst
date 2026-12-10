@@ -9,6 +9,7 @@ com\mycompany\mavenproject1\Homework3\Goblin\GoblinUnit.class
 com\mycompany\mavenproject1\ImmutableBox.class
 com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\BehaviourNodeBase.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyEscapeBehaviour.class
+com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\FloatingHealthNode.class
 com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\BehaviourParams.class
 com\mycompany\mavenproject1\StringReaderTest$SubClass.class
 com\mycompany\mavenproject1\Homework2\StudentPrefabs.class

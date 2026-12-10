@@ -13,7 +13,7 @@ import com.mycompany.mavenproject1.Homework3.Goblin.GoblinUnit;
 public class GoblinBuilder {
     public static GoblinProduct product;
     public GoblinUnit make(){
-        var cachedProduct = product.copy();
+        GoblinProduct cachedProduct = product.copy();
         reset();
         return new GoblinUnit(cachedProduct);
     }

@@ -27,17 +27,17 @@ public class GoblinUnit {
         this.hp = builder.getHp();
         this.loot = builder.getLoot();
         
-        behaviourChain = new SimpleBehaviourNode(2, () -> {
+        behaviourChain = new FloatingHealthNode(hp, 0.9f, () -> {
             message(name + " полностью здоровье");
             enemyBehaviour = new EnemyRoamBehaviour();
         });
 
-        behaviourChain.then(new SimpleBehaviourNode(1, () -> {
+        behaviourChain.then(new FloatingHealthNode(hp,0.5f, () -> {
             message(name + " с парой синяков");
             enemyBehaviour = new EnemyAttackBehaviour();
         }))
                 .then(new SimpleBehaviourNode(0, () -> {
-                    message(name + " оощутимо побит");
+                    message(name + " ощутимо побит");
                     enemyBehaviour = new EnemyEscapeBehaviour();
                 }))
                 .then(new SimpleBehaviourNode(-1, () -> {
@@ -45,7 +45,7 @@ public class GoblinUnit {
                     enemyBehaviour = new EnemyDeadBehaviour();
                 }));
 
-        behaviourChain.execute(new BehaviourParams(hp, false));
+        behaviourChain.execute(new BehaviourParams(hp));
         enemyBehaviour.PerformAction(name);
     }
 
@@ -53,7 +53,7 @@ public class GoblinUnit {
         if (hp > 0) {
             hp--;
         }
-        behaviourChain.execute(new BehaviourParams(hp, false));
+        behaviourChain.execute(new BehaviourParams(hp));
         enemyBehaviour.PerformAction(name);
     }
 
@@ -61,8 +61,8 @@ public class GoblinUnit {
         System.out.println(messageText);
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public Integer getHp() {
+        return hp;
     }
-
+    
 }

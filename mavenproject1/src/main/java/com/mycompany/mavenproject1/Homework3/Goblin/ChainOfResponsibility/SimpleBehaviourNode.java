@@ -11,7 +11,6 @@ package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
 public class SimpleBehaviourNode extends BehaviourNodeBase {
 
     private int targetHp;
-    private String scode;
 
     public SimpleBehaviourNode(int targetHp, Runnable handler) {
         this.targetHp = targetHp;
