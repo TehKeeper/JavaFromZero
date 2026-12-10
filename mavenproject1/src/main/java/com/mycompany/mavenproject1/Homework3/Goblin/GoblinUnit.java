@@ -4,9 +4,9 @@
  */
 package com.mycompany.mavenproject1.Homework3.Goblin;
 
-import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.BehaviourNodeBase;
-import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.BehaviourParams;
-import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.SimpleBehaviourNode;
+import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.*;
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.*;
+
 
 /**
  *
@@ -18,22 +18,31 @@ public class GoblinUnit {
     private String[] loot;
     private BehaviourNodeBase behaviourChain;
 
+    private IEnemyBehaviour enemyBehaviour;
+
+    private String name = "Гоблин";
+
     public GoblinUnit() {
         behaviourChain = new SimpleBehaviourNode(2, () -> {
             message("Полное здоровье");
+            enemyBehaviour = new EnemyRoamBehaviour();
         });
-        
+
         behaviourChain.then(new SimpleBehaviourNode(1, () -> {
-                    message("Пара синяков");
-                }))
+            message("Пара синяков");
+            enemyBehaviour = new EnemyAttackBehaviour();
+        }))
                 .then(new SimpleBehaviourNode(0, () -> {
                     message("Ощутимо побит");
+                    enemyBehaviour = new EnemyEscapeBehaviour();
                 }))
                 .then(new SimpleBehaviourNode(-1, () -> {
                     message("ПОМЕР");
+                    enemyBehaviour = new EnemyDeadBehaviour();
                 }));
 
         behaviourChain.execute(new BehaviourParams(hp, false));
+        enemyBehaviour.PerformAction(name);
     }
 
     public void damage() {
@@ -41,6 +50,7 @@ public class GoblinUnit {
             hp--;
         }
         behaviourChain.execute(new BehaviourParams(hp, false));
+        enemyBehaviour.PerformAction(name);
     }
 
     private void message(String messageText) {

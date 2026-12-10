@@ -12,6 +12,7 @@ com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\BehaviourPara
 com\mycompany\mavenproject1\StringReaderTest$SubClass.class
 com\mycompany\mavenproject1\Homework2\StudentPrefabs.class
 com\mycompany\mavenproject1\Homework2\Student.class
+com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyDeadBehaviour.class
 com\mycompany\mavenproject1\ImmutableBox$MutableBoxValues.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyAttackBehaviour.class
 com\mycompany\mavenproject1\StringReaderTest.class
