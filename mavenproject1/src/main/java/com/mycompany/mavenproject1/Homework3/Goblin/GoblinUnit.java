@@ -7,7 +7,6 @@ package com.mycompany.mavenproject1.Homework3.Goblin;
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.*;
 
-
 /**
  *
  * @author lexme
@@ -18,26 +17,26 @@ public class GoblinUnit {
     private String[] loot;
     private BehaviourNodeBase behaviourChain;
 
-    private IEnemyBehaviour enemyBehaviour;
+    private IEnemyBehaviour enemyBehaviour = new EnemyRoamBehaviour();
 
     private String name = "Гоблин";
 
     public GoblinUnit() {
         behaviourChain = new SimpleBehaviourNode(2, () -> {
-            message("Полное здоровье");
+            message(name + " полностью здоровье");
             enemyBehaviour = new EnemyRoamBehaviour();
         });
 
         behaviourChain.then(new SimpleBehaviourNode(1, () -> {
-            message("Пара синяков");
+            message(name + " с парой синяков");
             enemyBehaviour = new EnemyAttackBehaviour();
         }))
                 .then(new SimpleBehaviourNode(0, () -> {
-                    message("Ощутимо побит");
+                    message(name + " оощутимо побит");
                     enemyBehaviour = new EnemyEscapeBehaviour();
                 }))
                 .then(new SimpleBehaviourNode(-1, () -> {
-                    message("ПОМЕР");
+                    message(name + " ПОМЕР");
                     enemyBehaviour = new EnemyDeadBehaviour();
                 }));
 
