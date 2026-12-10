@@ -4,6 +4,7 @@
  */
 package com.mycompany.mavenproject1.Homework3;
 
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder.GoblinBuilder;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinUnit;
 import java.util.concurrent.TimeUnit;
 
@@ -13,11 +14,26 @@ import java.util.concurrent.TimeUnit;
  */
 public class Homework3Main {
     public static void main(String[] args) {
-        GoblinUnit goblin = new GoblinUnit();
+        var builder = new GoblinBuilder();
+        GoblinUnit gobbo = builder
+                .reset()
+                .setHp(3)
+                .withName("Гоббо")
+                .withLoot("3 медные монеты")
+                .make();
+        
+        GoblinUnit boblin = builder
+                .reset()
+                .setHp(5)
+                .withName("Боблин")
+                .withLoot("5 медных монет", "Щит из крышки от кастрюли")
+                .make();
+        
+        
         try {
             for (int i = 0; i < 5; i++) {
                 TimeUnit.SECONDS.sleep(1);
-                goblin.damage();
+                gobbo.damage();
             }
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();

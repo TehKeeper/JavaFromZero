@@ -1,6 +1,7 @@
 com\mycompany\mavenproject1\Homework3\Homework3Main.class
 com\mycompany\mavenproject1\StringReaderTest$SubBase.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\IEnemyBehaviour.class
+com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinProduct.class
 com\mycompany\mavenproject1\StringReaderTest$MidClass.class
 com\mycompany\mavenproject1\Homework2\StudentReader.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyRoamBehaviour.class
@@ -11,6 +12,7 @@ com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyEscapeBehaviour
 com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\BehaviourParams.class
 com\mycompany\mavenproject1\StringReaderTest$SubClass.class
 com\mycompany\mavenproject1\Homework2\StudentPrefabs.class
+com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinBuilder.class
 com\mycompany\mavenproject1\Homework2\Student.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyDeadBehaviour.class
 com\mycompany\mavenproject1\ImmutableBox$MutableBoxValues.class

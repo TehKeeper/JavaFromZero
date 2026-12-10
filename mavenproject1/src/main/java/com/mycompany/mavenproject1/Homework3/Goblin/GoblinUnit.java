@@ -5,6 +5,7 @@
 package com.mycompany.mavenproject1.Homework3.Goblin;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.*;
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.*;
 
 /**
@@ -21,7 +22,11 @@ public class GoblinUnit {
 
     private String name = "Гоблин";
 
-    public GoblinUnit() {
+    public GoblinUnit(GoblinProduct builder) {
+        this.name = builder.getName();
+        this.hp = builder.getHp();
+        this.loot = builder.getLoot();
+        
         behaviourChain = new SimpleBehaviourNode(2, () -> {
             message(name + " полностью здоровье");
             enemyBehaviour = new EnemyRoamBehaviour();
@@ -54,6 +59,10 @@ public class GoblinUnit {
 
     private void message(String messageText) {
         System.out.println(messageText);
+    }
+
+    public void setName(String name) {
+        this.name = name;
     }
 
 }
