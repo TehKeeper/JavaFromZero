@@ -32,7 +32,7 @@ public class GoblinUnit {
             enemyBehaviour = new EnemyRoamBehaviour();
         });
 
-        behaviourChain.then(new FloatingHealthNode(hp,0.5f, () -> {
+        behaviourChain.then(new FloatingHealthNode(hp,0.2f, () -> {
             message(name + " с парой синяков");
             enemyBehaviour = new EnemyAttackBehaviour();
         }))

@@ -6,6 +6,8 @@ package com.mycompany.mavenproject1.Homework3;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder.GoblinBuilder;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinUnit;
+
+import java.util.Random;
 import java.util.concurrent.TimeUnit;
 
 /**
@@ -15,16 +17,17 @@ import java.util.concurrent.TimeUnit;
 public class Homework3Main {
     public static void main(String[] args) {
         var builder = new GoblinBuilder();
+        Random random = new Random();
         GoblinUnit gobbo = builder
                 .reset()
-                .setHp(3)
+                .setHp(random.nextInt(3, 8))
                 .withName("Гоббо")
                 .withLoot("3 медные монеты")
                 .make();
         
         GoblinUnit boblin = builder
                 .reset()
-                .setHp(5)
+                .setHp(random.nextInt(3, 8))
                 .withName("Боблин")
                 .withLoot("5 медных монет", "Щит из крышки от кастрюли")
                 .make();
@@ -37,7 +40,7 @@ public class Homework3Main {
             
             while(gobbo.getHp()>0 && boblin.getHp()>0){
                    TimeUnit.SECONDS.sleep(1);
-                gobbo.damage();
+                gobbo.damage();     //todo check on dead goblins and get loot
                 boblin.damage();
             }
         } catch (InterruptedException e) {
