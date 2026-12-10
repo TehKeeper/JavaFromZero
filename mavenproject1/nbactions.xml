@@ -13,7 +13,7 @@
                 <exec.vmArgs>-Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8</exec.vmArgs>
                 <exec.args>${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}</exec.args>
                 <exec.appArgs></exec.appArgs>
-                <exec.mainClass>${packageClassName}</exec.mainClass>
+                <exec.mainClass>com.mycompany.mavenproject1.Homework3.Homework3Main</exec.mainClass>
                 <exec.executable>java</exec.executable>
             </properties>
         </action>
