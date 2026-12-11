@@ -11,19 +11,16 @@ package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
 public class FloatingHealthNode extends BehaviourNodeBase {
 
     private float targetValue;
-    private final float maxHp;
 
-    public FloatingHealthNode(int maxHp ,float targetValue, Runnable handler) {
+    public FloatingHealthNode(float targetValue, Runnable handler) {
         this.targetValue = targetValue;
-        this.maxHp = maxHp;
 
         super(handler);
-        
     }
 
     @Override
     protected boolean conditionsMet(BehaviourParams behavoiurParams) {
-        return behavoiurParams.getHp()/maxHp >= targetValue;
+        return behavoiurParams.getHpTemp() >= targetValue;
     }
 
 }

@@ -10,14 +10,19 @@ package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
  */
 public class BehaviourParams {
     private final int hp;
+    private final float hpTemp;
 
-    public BehaviourParams(Integer hp) {
+    public BehaviourParams(int hp, float hpTemp) {
         this.hp = hp;
+        this.hpTemp = hpTemp;
     }
 
-    public Integer getHp() {
+    public int getHp() {
         return hp;
     }
-    
+
+    public float getHpTemp() {
+        return hpTemp;
+    }
     
 }
