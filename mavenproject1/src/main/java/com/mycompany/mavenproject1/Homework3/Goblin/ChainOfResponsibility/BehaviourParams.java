@@ -8,7 +8,6 @@ import com.mycompany.mavenproject1.Homework3.Goblin.GoblinAdapter.ILootable;
 
 /**
  * Параметры для проверки условий поведения
- *
  * @author lexme
  */
 public class BehaviourParams {
@@ -26,7 +25,7 @@ public class BehaviourParams {
     }
 
     /**
-     * Отношение текущего здоровья к максимальному (0-1)
+     * Отношение текущего здоровья к максимальному (0-1
      *
      */
     public float getHpTemp() {

@@ -7,7 +7,7 @@ package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.IEnemyBehaviour;
 
 /**
- *
+ * 
  * @author lexme
  */
 public class FloatingHealthNode extends BehaviourNodeBase {
