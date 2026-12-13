@@ -10,7 +10,7 @@ import java.util.Optional;
 import java.util.function.Predicate;
 
 /**
- *
+ * Базовый класс для выбора поведения
  * @author lexme
  */
 public abstract class BehaviourNodeBase {

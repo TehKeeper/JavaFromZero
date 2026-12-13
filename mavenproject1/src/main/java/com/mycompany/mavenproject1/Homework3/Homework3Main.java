@@ -11,7 +11,7 @@ import com.mycompany.mavenproject1.Homework3.Goblin.GoblinDecor.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinProxy.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinUnit;
-import com.mycompany.mavenproject1.Homework3.Goblin.IGetName;
+import com.mycompany.mavenproject1.Homework3.Goblin.Interfaces.IGetName;
 import com.mycompany.mavenproject1.Utils.DLog;
 
 import java.util.Random;

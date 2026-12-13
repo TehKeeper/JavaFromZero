@@ -4,6 +4,8 @@
  */
 package com.mycompany.mavenproject1.Homework3.Goblin;
 
+import com.mycompany.mavenproject1.Homework3.Goblin.Interfaces.IGetName;
+import com.mycompany.mavenproject1.Homework3.Goblin.Interfaces.IHealthPoints;
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinAdapter.ILootable;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinAdapter.StringToLootAdapter;

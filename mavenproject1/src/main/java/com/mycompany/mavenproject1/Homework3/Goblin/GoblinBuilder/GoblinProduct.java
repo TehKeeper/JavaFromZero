@@ -5,8 +5,7 @@
 package com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.BehaviourNodeBase;
-import com.mycompany.mavenproject1.Homework3.Goblin.IGetName;
-import com.mycompany.mavenproject1.Utils.Utilities;
+import com.mycompany.mavenproject1.Homework3.Goblin.Interfaces.IGetName;
 
 /**
  *
@@ -59,7 +58,6 @@ public class GoblinProduct {
     }
 
     public void setBehaviour(BehaviourNodeBase behaviourNodes) {
-       
         this.behaviourNodes = behaviourNodes;
     }
 

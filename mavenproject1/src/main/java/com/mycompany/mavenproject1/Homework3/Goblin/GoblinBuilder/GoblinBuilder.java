@@ -6,7 +6,7 @@ package com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.BehaviourNodeBase;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinUnit;
-import com.mycompany.mavenproject1.Homework3.Goblin.IGetName;
+import com.mycompany.mavenproject1.Homework3.Goblin.Interfaces.IGetName;
 
 /**
  *

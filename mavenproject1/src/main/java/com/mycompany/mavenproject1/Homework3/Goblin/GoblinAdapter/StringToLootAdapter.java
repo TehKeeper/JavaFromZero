@@ -5,7 +5,7 @@
 package com.mycompany.mavenproject1.Homework3.Goblin.GoblinAdapter;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.BehaviourParams;
-import com.mycompany.mavenproject1.Homework3.Goblin.IHealthPoints;
+import com.mycompany.mavenproject1.Homework3.Goblin.Interfaces.IHealthPoints;
 import com.mycompany.mavenproject1.Utils.DLog;
 import java.util.Objects;
 

@@ -5,7 +5,7 @@
 package com.mycompany.mavenproject1.Homework3.Goblin.GoblinDecor;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinUnit;
-import com.mycompany.mavenproject1.Homework3.Goblin.IGetName;
+import com.mycompany.mavenproject1.Homework3.Goblin.Interfaces.IGetName;
 
 /**
  *
