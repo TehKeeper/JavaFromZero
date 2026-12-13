@@ -5,6 +5,7 @@
 package com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.BehaviourNodeBase;
+import com.mycompany.mavenproject1.Homework3.Goblin.IGetName;
 import com.mycompany.mavenproject1.Utils.Utilities;
 
 /**
@@ -14,7 +15,7 @@ import com.mycompany.mavenproject1.Utils.Utilities;
 public class GoblinProduct {
 
     private int hp = 3;
-    private String name = "Гоблин";
+    private IGetName name;
     private String[] loot = new String[0];
     private BehaviourNodeBase behaviourNodes;
 
@@ -33,7 +34,7 @@ public class GoblinProduct {
         return this.hp;
     }
 
-    public String getName() {
+    public IGetName getName() {
         return this.name;
     }
 
@@ -45,7 +46,7 @@ public class GoblinProduct {
         this.hp = hp;
     }
 
-    public void setName(String name) {
+    public void setName(IGetName name) {
         this.name = name;
     }
 
@@ -58,7 +59,7 @@ public class GoblinProduct {
     }
 
     public void setBehaviour(BehaviourNodeBase behaviourNodes) {
-        Utilities.message("BehaviourNode: " + behaviourNodes);
+       
         this.behaviourNodes = behaviourNodes;
     }
 

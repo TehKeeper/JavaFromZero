@@ -7,7 +7,10 @@ E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenpro
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\FloatingHealthNode.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\SimpleBehaviourNode.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinBuilder.java
+E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinNameBuilder\GoblinNameBuilder.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinProduct.java
+E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinDecor\GoblinDecorator.java
+E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinDecor\GoblinName.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinProxy\GoblinProxyUnit.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinProxy\IGoblinActions.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyAttackBehaviour.java
@@ -16,6 +19,7 @@ E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenpro
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyRoamBehaviour.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\IEnemyBehaviour.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\GoblinUnit.java
+E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\IGetName.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Goblin\IHealthPoints.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\Homework3\Homework3Main.java
 E:\Java Projects\JavaFromZero\mavenproject1\src\main\java\com\mycompany\mavenproject1\ImmutableBox.java

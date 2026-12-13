@@ -6,6 +6,7 @@ package com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.BehaviourNodeBase;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinUnit;
+import com.mycompany.mavenproject1.Homework3.Goblin.IGetName;
 
 /**
  *
@@ -26,7 +27,7 @@ public class GoblinBuilder {
         return this;
     }
 
-    public GoblinBuilder withName(String name) {
+    public GoblinBuilder withName(IGetName name) {
         product.setName(name);
         return this;
     }

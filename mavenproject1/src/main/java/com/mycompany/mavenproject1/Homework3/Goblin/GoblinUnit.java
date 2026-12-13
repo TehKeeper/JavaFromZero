@@ -13,7 +13,7 @@ import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.*;
  *
  * @author lexme
  */
-public class GoblinUnit implements IGoblinActions, IHealthPoints {
+public class GoblinUnit implements IGoblinActions, IHealthPoints, IGetName {
 
     private Integer hp = 3;
     private String[] loot;
@@ -21,13 +21,13 @@ public class GoblinUnit implements IGoblinActions, IHealthPoints {
 
     private IEnemyBehaviour enemyBehaviour = new EnemyRoamBehaviour();
 
-    private String name = "Гоблин";
+    private IGetName nameProvider;
     private final float hpMax;
 
     private boolean hasBehaviour;
 
     public GoblinUnit(GoblinProduct builder) {
-        this.name = builder.getName();
+        this.nameProvider = builder.getName();
         this.hp = builder.getHp();
         hpMax = hp;
         this.loot = builder.getLoot();
@@ -65,12 +65,17 @@ public class GoblinUnit implements IGoblinActions, IHealthPoints {
         else
             System.err.println("Goblin has no behaviour!");
 
-        enemyBehaviour.PerformAction(name);
+        enemyBehaviour.PerformAction(nameProvider.getName());
     }
 
     @Override
     public void tryPerformAct() {
         damage();
+    }
+
+    @Override
+    public String getName() {
+       return nameProvider.getName();
     }
 
 }
