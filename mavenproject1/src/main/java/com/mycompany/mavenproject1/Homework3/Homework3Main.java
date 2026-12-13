@@ -6,8 +6,10 @@ package com.mycompany.mavenproject1.Homework3;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder.GoblinBuilder;
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinProxy.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinUnit;
+import com.mycompany.mavenproject1.Utils.DLog;
 
 import java.util.Random;
 import java.util.concurrent.TimeUnit;
@@ -45,16 +47,30 @@ public class Homework3Main {
                 .withBehaviour(behaviourChain)
                 .make();
 
-        try {
-            for (int i = 0; i < 5; i++) {
+        IGoblinActions[] proxies = new IGoblinActions[]{
+            new GoblinProxyUnit(gobbo, gobbo),
+            new GoblinProxyUnit(boblin, boblin),};
 
+        try {
+            for (int j = 0; j < 15; j++) {
+             
+                TimeUnit.SECONDS.sleep(1);
+                DLog.log("[ХОД "+j+"]");
+                for (int i = 0; i < proxies.length; i++) {
+                    proxies[i].tryPerformAct();
+                }
             }
 
+            /*
             while (gobbo.getHp() > 0 && boblin.getHp() > 0) {
                 TimeUnit.SECONDS.sleep(1);
-                gobbo.damage();     //todo check on dead goblins and get loot
-                boblin.damage();
+
+                for (int i = 0; i < proxies.length; i++) {
+                    proxies[i].tryPerformAct();
+                }
+
             }
+            */
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             System.out.println("Sleep interrupted: " + e.getMessage());

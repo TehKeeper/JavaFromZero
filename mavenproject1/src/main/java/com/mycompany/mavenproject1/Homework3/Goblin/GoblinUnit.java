@@ -6,13 +6,14 @@ package com.mycompany.mavenproject1.Homework3.Goblin;
 
 import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.*;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder.*;
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinProxy.IGoblinActions;
 import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.*;
 
 /**
  *
  * @author lexme
  */
-public class GoblinUnit {
+public class GoblinUnit implements IGoblinActions, IHealthPoints {
 
     private Integer hp = 3;
     private String[] loot;
@@ -39,13 +40,14 @@ public class GoblinUnit {
         updateBehaviour();
     }
 
-    public void damage() {
+    private void damage() {
         if (hp > 0) {
             hp--;
         }
         updateBehaviour();
     }
 
+    @Override
     public Integer getHp() {
         return hp;
     }
@@ -57,13 +59,18 @@ public class GoblinUnit {
     private void updateBehaviour() {
         if (hasBehaviour) {
             enemyBehaviour = behaviourChain
-                    .execute(new BehaviourParams(hp, getHpTemp()))
+                    .execute(new BehaviourParams(getHp(), getHpTemp()))
                     .orElse(enemyBehaviour);
         }
         else
             System.err.println("Goblin has no behaviour!");
 
         enemyBehaviour.PerformAction(name);
+    }
+
+    @Override
+    public void tryPerformAct() {
+        damage();
     }
 
 }
