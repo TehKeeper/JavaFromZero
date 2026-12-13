@@ -4,7 +4,9 @@
  */
 package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
 
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.IEnemyBehaviour;
 import java.util.Objects;
+import java.util.Optional;
 import java.util.function.Predicate;
 
 /**
@@ -16,20 +18,31 @@ public abstract class BehaviourNodeBase {
     private BehaviourNodeBase nextNode;
     private boolean hasNextNode;
     private final Runnable handler;
+    private final IEnemyBehaviour behaviour;
 
-    public BehaviourNodeBase(Runnable handler) {
-        this.handler = Objects.requireNonNull(handler, "Пустое действие недопустимо!");
+    public BehaviourNodeBase(IEnemyBehaviour behaviourPattern) {
+        this(behaviourPattern, null);
     }
 
-    public void execute(BehaviourParams behavoiurParams) {
+    public BehaviourNodeBase(IEnemyBehaviour behaviourPattern, Runnable handler) {
+        this.behaviour = Objects.requireNonNull(behaviourPattern, "Пустое поведение недопустимо!");
+        this.handler = handler;
+    }
+
+    public Optional<IEnemyBehaviour> execute(BehaviourParams behavoiurParams) {
         if (conditionsMet(behavoiurParams)) {
-            handler.run();
-            return;
+            if (handler != null) {
+                handler.run();
+            }
+            return Optional.ofNullable(behaviour);
         }
 
         if (hasNextNode) {
-            nextNode.execute(behavoiurParams);
+            return nextNode.execute(behavoiurParams);
         }
+        
+        return Optional.empty();
+
     }
 
     protected abstract boolean conditionsMet(BehaviourParams behavoiurParams);

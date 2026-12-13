@@ -4,6 +4,8 @@
  */
 package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
 
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.IEnemyBehaviour;
+
 /**
  *
  * @author lexme
@@ -12,10 +14,16 @@ public class FloatingHealthNode extends BehaviourNodeBase {
 
     private float targetValue;
 
-    public FloatingHealthNode(float targetValue, Runnable handler) {
+    public FloatingHealthNode(float targetValue, IEnemyBehaviour behaviour, Runnable handler) {
         this.targetValue = targetValue;
 
-        super(handler);
+        super(behaviour,  handler);
+    }
+    
+    public FloatingHealthNode(float targetValue, IEnemyBehaviour behaviour) {
+        this.targetValue = targetValue;
+
+        super(behaviour);
     }
 
     @Override

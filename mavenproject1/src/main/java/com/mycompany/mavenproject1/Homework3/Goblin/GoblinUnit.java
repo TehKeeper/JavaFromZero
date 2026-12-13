@@ -23,44 +23,27 @@ public class GoblinUnit {
     private String name = "Гоблин";
     private final float hpMax;
 
+    private boolean hasBehaviour;
+
     public GoblinUnit(GoblinProduct builder) {
         this.name = builder.getName();
         this.hp = builder.getHp();
         hpMax = hp;
         this.loot = builder.getLoot();
+        behaviourChain = builder.getBehavoiurChain();
+     
+        hasBehaviour = behaviourChain != null;
         
-        behaviourChain = new FloatingHealthNode(0.9f, () -> {
-            message(name + " полностью здоровье");
-            enemyBehaviour = new EnemyRoamBehaviour();
-        });
+        System.out.println("Behaviour chain: "+behaviourChain+", has Chain: "+hasBehaviour);
 
-        behaviourChain.then(new FloatingHealthNode(0.2f, () -> {
-            message(name + " с парой синяков");
-            enemyBehaviour = new EnemyAttackBehaviour();
-        }))
-                .then(new SimpleBehaviourNode(0, () -> {
-                    message(name + " ощутимо побит");
-                    enemyBehaviour = new EnemyEscapeBehaviour();
-                }))
-                .then(new SimpleBehaviourNode(-1, () -> {
-                    message(name + " ПОМЕР");
-                    enemyBehaviour = new EnemyDeadBehaviour();
-                }));
-
-        behaviourChain.execute(new BehaviourParams(hp, getHpTemp()));
-        enemyBehaviour.PerformAction(name);
+        updateBehaviour();
     }
 
     public void damage() {
         if (hp > 0) {
             hp--;
         }
-        behaviourChain.execute(new BehaviourParams(hp, getHpTemp()));
-        enemyBehaviour.PerformAction(name);
-    }
-
-    private void message(String messageText) {
-        System.out.println(messageText);
+        updateBehaviour();
     }
 
     public Integer getHp() {
@@ -68,7 +51,19 @@ public class GoblinUnit {
     }
 
     private float getHpTemp() {
-        return hp/hpMax;
+        return hp / hpMax;
     }
-    
+
+    private void updateBehaviour() {
+        if (hasBehaviour) {
+            enemyBehaviour = behaviourChain
+                    .execute(new BehaviourParams(hp, getHpTemp()))
+                    .orElse(enemyBehaviour);
+        }
+        else
+            System.err.println("Goblin has no behaviour!");
+
+        enemyBehaviour.PerformAction(name);
+    }
+
 }

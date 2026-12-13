@@ -4,36 +4,41 @@
  */
 package com.mycompany.mavenproject1.Homework3.Goblin.GoblinBuilder;
 
+import com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility.BehaviourNodeBase;
+import com.mycompany.mavenproject1.Utils.Utilities;
+
 /**
  *
  * @author lexme
  */
 public class GoblinProduct {
+
     private int hp = 3;
     private String name = "Гоблин";
     private String[] loot = new String[0];
+    private BehaviourNodeBase behaviourNodes;
 
     public GoblinProduct(GoblinProduct origin) {
         this.hp = origin.hp;
         this.name = origin.name;
         this.loot = origin.loot;
+        this.behaviourNodes = origin.behaviourNodes;
     }
-    
+
     public GoblinProduct() {
-        
+
     }
-    
 
     public int getHp() {
-        return hp;
+        return this.hp;
     }
 
     public String getName() {
-        return name;
+        return this.name;
     }
 
     public String[] getLoot() {
-        return loot;
+        return this.loot;
     }
 
     public void setHp(int hp) {
@@ -47,10 +52,18 @@ public class GoblinProduct {
     public void setLoot(String[] loot) {
         this.loot = loot;
     }
-    
-    public GoblinProduct copy(){
+
+    public GoblinProduct copy() {
         return new GoblinProduct(this);
     }
-    
-    
+
+    public void setBehaviour(BehaviourNodeBase behaviourNodes) {
+        Utilities.message("BehaviourNode: " + behaviourNodes);
+        this.behaviourNodes = behaviourNodes;
+    }
+
+    public BehaviourNodeBase getBehavoiurChain() {
+        return this.behaviourNodes;
+    }
+
 }

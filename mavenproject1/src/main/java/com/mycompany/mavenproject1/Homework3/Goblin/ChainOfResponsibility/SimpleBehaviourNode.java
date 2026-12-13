@@ -4,6 +4,8 @@
  */
 package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
 
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinStrategy.IEnemyBehaviour;
+
 /**
  *
  * @author lexme
@@ -11,11 +13,18 @@ package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
 public class SimpleBehaviourNode extends BehaviourNodeBase {
 
     private int targetHp;
-
-    public SimpleBehaviourNode(int targetHp, Runnable handler) {
+    
+    public SimpleBehaviourNode(int targetHp, IEnemyBehaviour behaviour) {
         this.targetHp = targetHp;
 
-        super(handler);
+        super(behaviour);
+        
+    }
+
+    public SimpleBehaviourNode(int targetHp, IEnemyBehaviour behaviour, Runnable handler) {
+        this.targetHp = targetHp;
+
+        super(behaviour,  handler);
         
     }
 
