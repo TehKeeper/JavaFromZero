@@ -3,6 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package com.mycompany.mavenproject1.Homework3.Goblin.ChainOfResponsibility;
+import com.mycompany.mavenproject1.Homework3.Goblin.GoblinAdapter.ILootable;
 
 /**
  *
@@ -24,5 +25,8 @@ public class BehaviourParams {
     public float getHpTemp() {
         return hpTemp;
     }
+
+    
+    
     
 }

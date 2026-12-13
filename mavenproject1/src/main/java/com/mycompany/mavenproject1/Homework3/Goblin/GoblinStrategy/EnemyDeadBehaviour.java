@@ -12,7 +12,7 @@ public class EnemyDeadBehaviour implements IEnemyBehaviour {
 
     @Override
     public void PerformAction(String enemyName) {
-        System.out.println(enemyName + " мёртв и не сопротивляется");
+        System.out.println(enemyName + " мёртв и не сопротивляется.");
     }
     
 }

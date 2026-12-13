@@ -53,8 +53,8 @@ public class Homework3Main {
                 .make();
 
         IGoblinActions[] proxies = new IGoblinActions[]{
-            new GoblinProxyUnit(gobbo, gobbo),
-            new GoblinProxyUnit(boblin, boblin),};
+            new GoblinProxyUnit(gobbo, gobbo,gobbo.getLoot()),
+            new GoblinProxyUnit(boblin, boblin,boblin.getLoot())};
 
         try {
             for (int j = 0; j < 15; j++) {
