@@ -5,6 +5,7 @@
 package com.mycompany.mavenproject1.Homework4;
 
 import com.mycompany.mavenproject1.Homework4.Puddle.RunnableThreadClass;
+import com.mycompany.mavenproject1.Homework4.Threading.DeadlockMain;
 import com.mycompany.mavenproject1.Utils.DLog;
 
 /**
@@ -14,6 +15,11 @@ import com.mycompany.mavenproject1.Utils.DLog;
 public class Homework4Main {
 
     public static void main(String[] args) {
+        //runnableClassTest();
+        new DeadlockMain();    
+    }
+
+    private void runnableClassTest() {
         var t = new RunnableThreadClass();
 
         try {

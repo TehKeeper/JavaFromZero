@@ -24,12 +24,14 @@ com\mycompany\mavenproject1\Homework3\Goblin\GoblinDecor\GoblinName.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinProduct.class
 com\mycompany\mavenproject1\StringReaderTest$MidClass.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyRoamBehaviour.class
+com\mycompany\mavenproject1\Homework4\Threading\DeadlockMain.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinAdapter\IngameItem.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinAdapter\StringToLootAdapter.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinProxy\IGoblinActions.class
 com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\BehaviourParams.class
 com\mycompany\mavenproject1\Homework2\StudentPrefabs.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinBuilder.class
+com\mycompany\mavenproject1\Homework4\Threading\Locker.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinProxy\GoblinProxyUnit.class
 com\mycompany\mavenproject1\Homework2\Student.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyAttackBehaviour.class
