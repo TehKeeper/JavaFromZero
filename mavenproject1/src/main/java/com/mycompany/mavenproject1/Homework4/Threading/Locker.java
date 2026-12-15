@@ -10,29 +10,28 @@ import com.mycompany.mavenproject1.Utils.DLog;
  *
  * @author lexme
  */
-public class Locker{
+public class Locker {
 
     private final String message;
 
     public Locker(String message) {
         this.message = message;
     }
-   
 
     synchronized void call(Locker l) {
-        try{
-            printMessage();
+        printMessage();
+        try {
+            
             Thread.sleep(1000);
-        }catch(Exception e){
-            DLog.logError("Thread error! "+e);
+        } catch (Exception e) {
+            DLog.logError("Thread error! " + e);
         }
         l.printMessage();
-        
+
     }
-    
-    synchronized void printMessage(){
+
+    synchronized void printMessage() {
         DLog.log(message);
     }
 
-   
 }
