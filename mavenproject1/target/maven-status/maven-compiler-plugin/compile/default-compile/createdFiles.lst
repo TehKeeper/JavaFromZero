@@ -16,6 +16,7 @@ com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyEscapeBehaviour
 com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\FloatingHealthNode.class
 com\mycompany\mavenproject1\StringReaderTest$SubClass.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinAdapter\ILootable.class
+com\mycompany\mavenproject1\Homework4\Circulation\CallMaker.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyDeadBehaviour.class
 com\mycompany\mavenproject1\ImmutableBox$MutableBoxValues.class
 com\mycompany\mavenproject1\StringReaderTest.class
@@ -27,13 +28,16 @@ com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinProduct.class
 com\mycompany\mavenproject1\Homework4\Threading\LiveLockResource.class
 com\mycompany\mavenproject1\StringReaderTest$MidClass.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinStrategy\EnemyRoamBehaviour.class
+com\mycompany\mavenproject1\Homework4\Circulation\WaiterExecutorBase.class
 com\mycompany\mavenproject1\Homework4\Threading\LiveLockExec.class
 com\mycompany\mavenproject1\Homework4\Threading\DeadlockMain.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinAdapter\IngameItem.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinAdapter\StringToLootAdapter.class
+com\mycompany\mavenproject1\Homework4\Circulation\Waiter.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinProxy\IGoblinActions.class
 com\mycompany\mavenproject1\Homework3\Goblin\ChainOfResponsibility\BehaviourParams.class
 com\mycompany\mavenproject1\Homework2\StudentPrefabs.class
+com\mycompany\mavenproject1\Homework4\Circulation\CallReceiver.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinBuilder\GoblinBuilder.class
 com\mycompany\mavenproject1\Homework4\Threading\Locker.class
 com\mycompany\mavenproject1\Homework3\Goblin\GoblinProxy\GoblinProxyUnit.class

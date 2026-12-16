@@ -4,6 +4,7 @@
  */
 package com.mycompany.mavenproject1.Homework4;
 
+import com.mycompany.mavenproject1.Homework4.Circulation.*;
 import com.mycompany.mavenproject1.Homework4.Puddle.RunnableThreadClass;
 import com.mycompany.mavenproject1.Homework4.Threading.*;
 import com.mycompany.mavenproject1.Utils.DLog;
@@ -18,7 +19,7 @@ public class Homework4Main {
 
     public static void main(String[] args) {
 
-        System.out.println("Press [L] for livelock, [D] for deadlock");
+        System.out.println("Press [L] for livelock, [D] for deadlock, [C] for 1-2-1-2 circulation");
         BufferedReader r = new BufferedReader(
                 new InputStreamReader(System.in));
 
@@ -34,6 +35,16 @@ public class Homework4Main {
                 System.out.println("Daring today, are we?");
                 new DeadlockMain();
             }
+
+            if (result.toLowerCase().equals("c")) {
+                System.out.println("Ping-pong circulate");
+                Waiter waiter = new Waiter();
+
+                new CallReceiver(waiter, 1);
+                new CallMaker(waiter, 2);
+                return;
+
+            }
         } catch (Exception e) {
             System.err.println("Exception! " + e);
         }
@@ -43,18 +54,4 @@ public class Homework4Main {
         //new DeadlockMain();    
     }
 
-    private void runnableClassTest() {
-        var t = new RunnableThreadClass();
-
-        try {
-            for (int i = 0; i < 10; i++) {
-                DLog.log("Main thread output: " + i);
-                Thread.sleep(1000);
-            }
-        } catch (InterruptedException e) {
-            DLog.log("Main thread interrupted!");
-        }
-
-        DLog.log("Main thread finished");
-    }
 }
